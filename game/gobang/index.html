@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>五子棋游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>五子棋游戏</h1>
+            <div class="game-info">
+                <div class="current-player">
+                    <span>当前玩家：</span>
+                    <span id="currentPlayer" class="player-indicator">黑棋</span>
+                </div>
+                <div class="game-status">
+                    <span>游戏状态：</span>
+                    <span id="gameStatus">准备开始</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="board-container">
+                <canvas id="board" width="450" height="450"></canvas>
+            </div>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-primary">开始游戏</button>
+                <button id="pauseBtn" class="btn btn-secondary">暂停</button>
+                <button id="undoBtn" class="btn btn-warning">悔棋</button>
+                <button id="restartBtn" class="btn btn-danger">重新开始</button>
+            </div>
+
+            <div class="score-board">
+                <div class="score-item">
+                    <span class="score-label">黑棋胜：</span>
+                    <span id="blackWins" class="score-value">0</span>
+                </div>
+                <div class="score-item">
+                    <span class="score-label">白棋胜：</span>
+                    <span id="whiteWins" class="score-value">0</span>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="instructions">
+                <h3>游戏说明</h3>
+                <ul>
+                    <li>点击棋盘交叉点落子</li>
+                    <li>黑棋先行，双方交替落子</li>
+                    <li>先连成五子（横、竖、斜）者获胜</li>
+                    <li>可以使用悔棋功能撤销上一步</li>
+                </ul>
+            </div>
+        </footer>
+    </div>
+
+    <script src="gobang.js"></script>
+</body>
+</html>
